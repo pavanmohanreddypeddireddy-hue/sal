@@ -95,3 +95,4 @@ using the same patterns already in `app.py`/`models.py`:
 - Multi-language UI (Flask-Babel + `.po` translation files)
 - Confusion matrix / precision / recall reporting (add to `train.py` using
   `sklearn.metrics` on the held-out test split)
+"# HAND-GESTURES" 
